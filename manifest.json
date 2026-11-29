@@ -1,0 +1,51 @@
+{
+    "format":  1,
+    "pack":  "1.0.0",
+    "released":  "2026-11-29",
+    "page":  "https://quinwn.itch.io/simple-gamer-toolkit",
+    "notes":  "First release.",
+    "apps":  {
+                 "kithub":  {
+                                "version":  "1.0.0",
+                                "file":  "KitHub.exe",
+                                "sha256":  "1949f095bd8ddf9c44c80c277b38555220867636ad5353947370ea81f1a7ebfd",
+                                "size":  65965786
+                            },
+                 "crosshair":  {
+                                   "version":  "1.0.0",
+                                   "file":  "CrosshairStudio/CrosshairStudio.exe",
+                                   "sha256":  "a618a91abffdee40a48ea163baef7503eab006168ee9929dc7b489da36b641b9",
+                                   "size":  66624765
+                               },
+                 "cursor":  {
+                                "version":  "1.0.0",
+                                "file":  "CursorStudio/CursorStudio.exe",
+                                "sha256":  "a66edf0d8cc73e0dd3360e6c438de720783eb66274ef2223be53297bd0b79ddb",
+                                "size":  41058415
+                            },
+                 "snapback":  {
+                                  "version":  "1.0.0",
+                                  "file":  "Snapback/Snapback.exe",
+                                  "sha256":  "a7b70f2e5ae9b3260be05d8fa4d7a5ecf3b9c9b089668c858f65a9888a923910",
+                                  "size":  138240
+                              },
+                 "displaydeck":  {
+                                     "version":  "1.0.0",
+                                     "file":  "DisplayDeck/DisplayDeck.exe",
+                                     "sha256":  "27ea44f8a979f9bdcbe13e3bf785b8e2fdc89ddb26cb6405cc4b657e9c38ff9c",
+                                     "size":  91648
+                                 },
+                 "pcmonitor":  {
+                                   "version":  "1.0.0",
+                                   "file":  "PCMonitor/PCMonitor.exe",
+                                   "sha256":  "60183996cabf2da70710c9ed968135b8f0c9725e7d678827a9eccd223afbeb06",
+                                   "size":  218112
+                               },
+                 "audiodeck":  {
+                                   "version":  "1.0.0",
+                                   "file":  "AudioDeck/AudioDeck.exe",
+                                   "sha256":  "3d49cce7cf35e1dd591e754151850005fa89fdc31a7d82d9ad0406974567b834",
+                                   "size":  120320
+                               }
+             }
+}
