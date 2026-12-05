@@ -44,8 +44,8 @@
                  "audiodeck":  {
                                    "version":  "1.0.0",
                                    "file":  "AudioDeck/AudioDeck.exe",
-                                   "sha256":  "3d49cce7cf35e1dd591e754151850005fa89fdc31a7d82d9ad0406974567b834",
-                                   "size":  120320
+                                   "sha256":  "9fa6f49714243ab2798dfe4fca046df554b8dba713a6be8fd7bd7c7236533def",
+                                   "size":  120832
                                }
              }
 }
