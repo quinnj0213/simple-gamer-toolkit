@@ -1,7 +1,7 @@
 {
     "format":  1,
     "pack":  "1.0.0",
-    "released":  "2026-11-29",
+    "released":  "2026-12-05",
     "page":  "https://quinwn.itch.io/simple-gamer-toolkit",
     "notes":  "First release.",
     "apps":  {
@@ -26,8 +26,8 @@
                  "snapback":  {
                                   "version":  "1.0.0",
                                   "file":  "Snapback/Snapback.exe",
-                                  "sha256":  "a7b70f2e5ae9b3260be05d8fa4d7a5ecf3b9c9b089668c858f65a9888a923910",
-                                  "size":  138240
+                                  "sha256":  "739529f41e8e2c6f0d7541dc14da562415518b0c084f0155e4dee77ddbb5c42e",
+                                  "size":  141824
                               },
                  "displaydeck":  {
                                      "version":  "1.0.0",
